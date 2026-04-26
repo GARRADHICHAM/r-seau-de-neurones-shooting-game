@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neural Shooter — M2 IA2</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #080e1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- ── Librairies ── -->
+  <script src="libraries/p5.min.js"></script>
+  <!-- ml5.js HandPose (CDN) -->
+  <script src="https://unpkg.com/ml5@latest/dist/ml5.min.js"></script>
+
+  <!-- ── Ordre de chargement (CRITIQUE) ── -->
+  <!-- 1. Constants + Map -->
+  <script src="map.js"></script>
+
+  <!-- 2. BehaviorManager avant Vehicle -->
+  <script src="behaviormanager.js"></script>
+
+  <!-- 3. Vehicle + entités de base -->
+  <script src="vehicle.js"></script>
+  <script src="bullet.js"></script>
+  <script src="ammodrop.js"></script>
+  <script src="healthdrop.js"></script>
+  <script src="gundrop.js"></script>
+  <script src="door.js"></script>
+  <script src="trap.js"></script>
+
+  <!-- 4. Joueur -->
+  <script src="player.js"></script>
+
+  <!-- 5. Ennemis de base -->
+  <script src="enemy.js"></script>
+
+  <!-- 6. Réseau de neurones + évolution -->
+  <script src="neuralnet.js"></script>
+  <script src="evolution.js"></script>
+
+  <!-- 7. NeuroEnemy -->
+  <script src="neuroenemy.js"></script>
+
+  <!-- 8. UI + contrôleur webcam -->
+  <script src="training-ui.js"></script>
+  <script src="ml5-controller.js"></script>
+
+  <!-- 9. Sons -->
+  <script src="sounds.js"></script>
+
+  <!-- 10. Boucle principale -->
+  <script src="sketch.js"></script>
+
+</body>
+</html>
